@@ -149,7 +149,17 @@
       "change_pct": -1.49,
       "lasted_days": null,
       "recovery_date": null
+    },
+    {
+      "id": 16,
+      "date": "2026-12-30",
+      "trigger_z": -0.57,
+      "consecutive_drops": 3,
+      "close": 24936.33,
+      "change_pct": -0.61,
+      "lasted_days": null,
+      "recovery_date": null
     }
   ],
-  "next_id": 16
+  "next_id": 17
 }
